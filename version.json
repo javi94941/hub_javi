@@ -1,7 +1,7 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "04b6d7c8de79889f1d5625471e86cd74a6b6d2942f4019f0863d18c83d22b703",
+  "sha256": "64aa7ac8805c916b9364132b87d25d2a4b6a5c1d3cf326e142f53c26cfddffe3",
   "url": "https://gofile.io/d/ksRwNF65",
-  "notes": "1.8.3: Gmail signs in inside Hub by importing the Google session from Firefox, plus pin projects to the top of the sidebar"
+  "notes": "1.8.4: browser session import works with Firefox, Chrome and Edge; search suggestions in the scratch search"
 }
