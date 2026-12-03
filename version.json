@@ -1,7 +1,7 @@
 {
-  "version": "1.8.8",
+  "version": "1.8.9",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "b722470cd3186200d1377bc448c5d54b1f7edbab36ec07fb9f1c79446836004f",
-  "url": "https://gofile.io/d/5fhAHh9V",
-  "notes": "1.8.8: real search suggestions from the search engine in the top bar and in the shelf search"
+  "sha256": "7c6fa40f15a51fb05ecd1c2a570d6bef7431fba5f8045ee6d1af1f145539e0d2",
+  "url": "https://gofile.io/d/Sla4Xagv",
+  "notes": "1.8.9: Google session import now works in the shelf too, so YouTube and Gmail open signed in there"
 }
