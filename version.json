@@ -1,7 +1,7 @@
 {
-  "version": "1.8.9",
+  "version": "1.9.0",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "7c6fa40f15a51fb05ecd1c2a570d6bef7431fba5f8045ee6d1af1f145539e0d2",
-  "url": "https://gofile.io/d/Sla4Xagv",
-  "notes": "1.8.9: Google session import now works in the shelf too, so YouTube and Gmail open signed in there"
+  "sha256": "3c85871f0a6d3ecccc948a87cc389bc50f883d83d772f6d282251b9ec0b7705a",
+  "url": "https://gofile.io/d/jm8cW8Kd",
+  "notes": "1.9.0: site language control in settings, and the sidebar no longer overlaps the page you are viewing"
 }
