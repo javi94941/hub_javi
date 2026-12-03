@@ -1,7 +1,7 @@
 {
-  "version": "1.8.4",
+  "version": "1.8.5",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "64aa7ac8805c916b9364132b87d25d2a4b6a5c1d3cf326e142f53c26cfddffe3",
-  "url": "https://gofile.io/d/ksRwNF65",
-  "notes": "1.8.4: browser session import works with Firefox, Chrome and Edge; search suggestions in the scratch search"
+  "sha256": "0204af6e17f4605fe3a3750a5908c95a6a2c840ffa3197919d49b048193823a8",
+  "url": "https://gofile.io/d/G6uzMQaE",
+  "notes": "1.8.5: searching from a project opens the search in a new scratch tab and leaves the project untouched; scratch search uses Google and saves to history"
 }
