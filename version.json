@@ -1,5 +1,6 @@
 {
-  "version": "1.6.0",
-  "url": "https://gofile.io/d/MpW7RPaU",
-  "notes": "لينك ثابت للمشاركة على النت من جوه الاب، تصليح Install.bat"
+  "version": "1.6.1",
+  "url": "https://gofile.io/d/BVgGDhiX",
+  "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
+  "notes": "تلميح الأزرار بقى جنبها، وتحديث صغير بينزل الملف الأساسي بس"
 }
