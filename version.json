@@ -1,7 +1,7 @@
 {
-  "version": "1.8.6",
+  "version": "1.8.7",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "bc5ad95d30f50ac88c1012d03a265d7c3acf22b3864c1e9b95197f5582718f99",
-  "url": "https://gofile.io/d/TjuA1hmD",
-  "notes": "1.8.6: new tab button in the toolbar and Ctrl+T; typing a link or a search from any screen opens a new tab and leaves the open project untouched"
+  "sha256": "70e82625562a9858bf75c2fdcc3325d5c09c72c55b285c30df25c9f223595ab2",
+  "url": "https://gofile.io/d/f91OSuBP",
+  "notes": "1.8.7: new shelf section that keeps the pages you open there, with a card for each page and a list under the section in the sidebar"
 }
