@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "url": "https://gofile.io/d/uXg4dKbW",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "notes": "مساحة بحث مؤقتة: كل حاجة بتتمسح لما تخرج، واللي تحبه يفضل في المحفوظ"
+  "notes": "المساحة المؤقتة بتحفظ اللي تحبه، محرك البحث الافتراضي DuckDuckGo، والصفحات بتفتح دارك"
 }
