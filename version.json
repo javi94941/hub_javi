@@ -1,1 +1,1 @@
-{"version":"1.8.1","asar":"https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar","sha256":"8f36a3311fd76642a2ae91df76dad484980ba08d949db93f4e5ed794bd6a87e6","url":"https://gofile.io/d/ksRwNF65","notes":"1.8.1"}
+{"version":"1.8.2","asar":"https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar","sha256":"689b5d9d707c4f0c1c3049c75335603424e93a9127a106fa1ac308b03686f836","url":"https://gofile.io/d/ksRwNF65","notes":"1.8.2: Google sign-in fallback - opens the blocked page in the real browser (Firefox/Chrome/Edge)"}
