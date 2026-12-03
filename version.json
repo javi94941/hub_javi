@@ -1,1 +1,7 @@
-{"version":"1.8.2","asar":"https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar","sha256":"689b5d9d707c4f0c1c3049c75335603424e93a9127a106fa1ac308b03686f836","url":"https://gofile.io/d/ksRwNF65","notes":"1.8.2: Google sign-in fallback - opens the blocked page in the real browser (Firefox/Chrome/Edge)"}
+{
+  "version": "1.8.3",
+  "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
+  "sha256": "04b6d7c8de79889f1d5625471e86cd74a6b6d2942f4019f0863d18c83d22b703",
+  "url": "https://gofile.io/d/ksRwNF65",
+  "notes": "1.8.3: Gmail signs in inside Hub by importing the Google session from Firefox, plus pin projects to the top of the sidebar"
+}
