@@ -1,7 +1,7 @@
 {
-  "version": "1.8.7",
+  "version": "1.8.8",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "sha256": "70e82625562a9858bf75c2fdcc3325d5c09c72c55b285c30df25c9f223595ab2",
-  "url": "https://gofile.io/d/f91OSuBP",
-  "notes": "1.8.7: new shelf section that keeps the pages you open there, with a card for each page and a list under the section in the sidebar"
+  "sha256": "b722470cd3186200d1377bc448c5d54b1f7edbab36ec07fb9f1c79446836004f",
+  "url": "https://gofile.io/d/5fhAHh9V",
+  "notes": "1.8.8: real search suggestions from the search engine in the top bar and in the shelf search"
 }
