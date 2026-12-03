@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "url": "https://gofile.io/d/28jOHvkA",
+  "version": "1.7.2",
+  "url": "https://gofile.io/d/MvIl0sRs",
   "asar": "https://raw.githubusercontent.com/javi94941/hub_javi/main/app.asar",
-  "notes": "المساحة المؤقتة بتحفظ اللي تحبه، محرك البحث الافتراضي DuckDuckGo، والصفحات بتفتح دارك"
+  "notes": "اقتراحات المواقع في شريط البحث، إصلاح تسجيل جوجل، وستب صغير 6 ميجا"
 }
